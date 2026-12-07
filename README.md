@@ -1,10 +1,11 @@
 <h1 align="center">Hi 👋, I'm Kxrn Gupta</h1>
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=00D1FF&center=true&vCenter=true&width=480&lines=Independent+Artist+%26+Music+Producer;Founder+%26+CEO+%40+Gupta+Ventures;Systems+Architect+%26+Rust+Developer;Open-Source+Contributor+(Tauri+%26+Microsoft);Multi-Agent+AI+Researcher" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=00D1FF&center=true&vCenter=true&width=480&lines=Independent+Artist+%26+Music+Producer;Founder+%26+CEO+%40+Gupta+Ventures;Systems+Architect+%26+Rust+Developer;Open-Source+Contributor+(Tauri+%26+Microsoft);Multi-Agent+AI+Researcher;Published+Author+(Kuch+Khas+Baatein)" alt="Typing SVG" />
 </p>
 
 <p align="center">
   <a href="https://kxrn.is-a.dev"><img src="https://img.shields.io/badge/Portfolio-kxrn.is--a--dev-00ea62?style=flat-square&logo=googlechrome&logoColor=black" /></a>
+  <a href="https://kxrn.is-a.dev/books/kuch-khas-baatein"><img src="https://img.shields.io/badge/Author-Kuch_Khas_Baatein-FF9900?style=flat-square&logo=amazon&logoColor=white" /></a>
   <a href="https://open.spotify.com/artist/57sDiEfeHnIZX2g7gvPBR2"><img src="https://img.shields.io/badge/Spotify-Verified_Artist-1DB954?style=flat-square&logo=spotify&logoColor=white" /></a>
   <a href="https://music.apple.com/artist/1816229675"><img src="https://img.shields.io/badge/Apple_Music-Kxrn-FA2D48?style=flat-square&logo=apple-music&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/karanguptadev"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
@@ -22,6 +23,7 @@
 | **Gupta Ventures** | Founder & Systems Architect | Parent technology venture & autonomous systems laboratory. |
 | **DuskyMoon Productions** | Founder & Record Label Head | Independent music label & digital audio publishing house. |
 | **Music Career (Kxrn)** | Producer & Indie Artist | Singles: [**Roothi Radhe**](https://open.spotify.com/artist/57sDiEfeHnIZX2g7gvPBR2) • [**Sapne**](https://open.spotify.com/track/01zlbkclGL6OlMpekdfBZD) *(Live on Spotify & Apple Music)* |
+| **Published Author** | Hindi Poetry (*Chitresh Gupta*) | [**Kuch Khas Baatein: Ek Safar Ehsaas Ka**](https://kxrn.is-a.dev/books/kuch-khas-baatein) • [Amazon India](https://www.amazon.in/dp/B0HTKFJF8W) • [Open Library](https://openlibrary.org/books/OL63386862M) • [Wikidata](https://www.wikidata.org/wiki/Q142387925) *(ISBN `9788166172830`)* |
 | **Open Source & Ecosystems** | Core Contributor | Tauri Ecosystem (Rank #6 Worldwide / #4 Human) • Microsoft PowerToys (Merged) • Meta Docusaurus • winget Publisher |
 | **AI & Security Research** | Lead Builder | SwarmForge *(DOI: `10.5281/zenodo.22647525`)* • ForgeGuard AppSec Engine |
 
